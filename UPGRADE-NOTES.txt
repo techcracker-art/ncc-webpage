@@ -1,0 +1,34 @@
+SNMV NCC AIR WING — COMPLETE PREMIUM REDESIGN
+
+This release builds on the supplied SNMV NCC Air Wing website and retains its approved content and assets.
+
+Identity preserved:
+- Indian Air Force emblem, NCC emblem, SNMV College logo, Coimbatore Welfare Association logo — in the approved order.
+- SNMV / NCC AIR WING wordmark text remains. The separate SN monogram is not used.
+
+Experience improvements:
+- Refined aviation-inspired visual system, typography, spacing, cards and responsive layouts.
+- Reading progress indicator, active navigation state and back-to-top control.
+- Filterable gallery categories using the 16 supplied photographs.
+- Gallery viewer with previous/next controls, keyboard navigation, focus handling and escape-to-close.
+- Improved accessible labels, focus states, reduced-motion support and mobile navigation.
+- Roll of Honour search and year filter retained.
+- Social preview metadata and NCC emblem favicon added.
+
+Content integrity:
+- Existing source links, annual report links, historical caveats and Roll of Honour data retained.
+- Gallery categories are navigational groupings only; they do not assert dates or event names.
+- Verify current appointments, contact details, ranks and recruitment rules with official authorities before public launch.
+
+HOW TO RUN:
+1. Extract the ZIP.
+2. Open the extracted folder in Visual Studio Code.
+3. Open index.html with Live Server.
+4. Keep the css, js, images and reports folders alongside index.html.
+
+
+NCC COMMAND STRUCTURE UPDATE (02 DECEMBER 2026)
+- Added four leadership profiles: Director General NCC, DDG TN/P/AN Directorate, Coimbatore Group Commander and 2 (TN) Air Squadron NCC Commanding Officer.
+- Portraits are embedded from the institutional NCC page hosted by Hindusthan Institute of Technology (https://hit.edu.in/ncc.html). An internet connection is required to display these four portraits.
+- The page includes a verification note because NCC appointments can change. Confirm current appointments with the respective headquarters before public release.
+- The SNMV College ANO profile for Fg Offr T. Purushothaman remains a separate college-level profile.
